@@ -11,7 +11,7 @@ We use the Gaia platform in multiple test boxes and test box families. Here are 
 
 ### Controlling options
 
-The Gaia machines are controlled through HTTP API with websocket to enable a server to client communication. You can create your own client on top of the API or you can use one of the clients we maintain. Which ever option you choose the same principals defined here applies. 
+The Gaia machines are controlled through HTTP API with WebSocket to enable a server to client communication. You can create your own client on top of the API or you can use one of the clients we maintain. Whichever option you choose the same principals defined here applies. 
 
 See further documentation:
 - [HTTP API](HTTP-API)
@@ -24,7 +24,7 @@ Use any web browser to browse through the API. Responses are in a JSON format so
 
 Gaia API follows [Siren](https://github.com/kevinswiber/siren) with some additions.
 
-API is found from address [URL]/api, where the URL is the URL to your gaia machine or virtual gaia instance.
+API is found from address [URL]/api, where the URL is the URL to your Gaia machine or virtual Gaia instance.
 
 
 ## Applications
@@ -47,7 +47,7 @@ Here I will list some application types. This is not a comprehensive list of app
 
 ### Stateful applications
 
-Stateful application is a type of application that defines a limited number of states. In most cases, there are two states: work/home, open/close, etc.
+A stateful application is a type of application that defines a limited number of states. In most cases, there are two states: work/home, open/close, etc.
 
 ### CNC robot
 
