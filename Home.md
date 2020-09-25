@@ -1,21 +1,22 @@
-# Gaia Python Client
-
-This project introduces a thin client for JOT Gaia HTTP API written on python. See the API description bellow. The usage of the client is described on example.py.
-
-## Installation
-
-The preferred way to install is to use pip ```pip install gaiaclient```
-
-# JOT Gaia HTTP API quick start
-
-## Gaia Machines
-
-- [G5](https://github.com/jotautomation/G5-Test-Sequencer-Docs)
-- [M Box](https://github.com/jotautomation/M-Box-Test-Sequencer-Docs)
-
 ## What it is?
 
 Low-ceremony, simple, and self-assisting HATEOAS RestFul API for controlling JOT Automation Gaia platform testers.
+
+## Gaia Machines
+
+We use the Gaia platform in multiple test boxes and test box families. Here are instructions for test box family specific instructions:
+
+- [G5](G5-home)
+- [M Box](M-box-home)
+
+### Controlling options
+
+The Gaia machines are controlled through HTTP API with websocket to enable a server to client communication. You can create your own client on top of the API or you can use one of the clients we maintain. Which ever option you choose the same principals defined here applies. 
+
+See further documentation:
+- [HTTP API](HTTP-API-home)
+- [.NET/C# client](https://github.com/jotautomation/gaiadotnetclient)
+- [Python client](https://github.com/jotautomation/gaiapythonclient)
 
 ### Browse the API
 
