@@ -95,3 +95,17 @@ State actions do change the state of the main state machine. State actions are f
 #### Blocked actions vs actions
 
 If it is not allowed to execute the action, the action is listed under blocked actions instead of actions.
+
+## Client examples
+
+We have created free open-source clients to help the integration work. Find clients with example code here:
+
+ - [.NET/C#](https://github.com/jotautomation/gaiadotnetclient)
+ - [Python](https://github.com/jotautomation/gaiapythonclient)
+
+
+## Tips to create your own client
+
+Keep it simple. As you can see from our examples we don't define application or action types on the client-side. Instead, we call applications and actions by name. This way client-side is super thin and still capable of controlling any application. Thus you don't need to introduce a new application type on the client-side when a new application type is introduced on the server-side.
+
+
