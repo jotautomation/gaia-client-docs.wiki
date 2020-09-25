@@ -6,15 +6,15 @@ Low-ceremony, simple, and self-assisting HATEOAS RestFul API for controlling JOT
 
 We use the Gaia platform in multiple test boxes and test box families. Here are instructions for test box family specific instructions:
 
-- [G5](G5-home)
-- [M Box](M-box-home)
+- [G5](G5)
+- [M Box](M-box)
 
 ### Controlling options
 
 The Gaia machines are controlled through HTTP API with websocket to enable a server to client communication. You can create your own client on top of the API or you can use one of the clients we maintain. Which ever option you choose the same principals defined here applies. 
 
 See further documentation:
-- [HTTP API](HTTP-API-home)
+- [HTTP API](HTTP-API)
 - [.NET/C# client](https://github.com/jotautomation/gaiadotnetclient)
 - [Python client](https://github.com/jotautomation/gaiapythonclient)
 
