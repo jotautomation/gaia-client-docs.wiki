@@ -8,8 +8,8 @@ It is a control platform designed to make things easier for us and for you, our 
 
 We use the Gaia platform in multiple test boxes and test box families. Here are instructions for test box family specific instructions:
 
-- [G5](G5)
-- [M Box](M-box)
+- [JOT G5 Final Tester](G5)
+- [JOT M Test Box](M-box)
 
 ## Controlling options
 
