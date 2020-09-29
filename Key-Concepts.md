@@ -1,3 +1,5 @@
+#  Key Concepts
+
 ## States
 
 Each machine using Gaia platform has a state machine to ensure that the devices (actuators, robots, etc.) on the machine are in a correct state. This ensures that all initializations are done before testing is started, but also that DUT is locked and released, slide or hatch closed and opened when DUT is replaced, etc.   
