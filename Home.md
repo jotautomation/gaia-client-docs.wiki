@@ -9,7 +9,7 @@ Gaia platform is a standardized way to control JOT test machines. You need to le
 We use the Gaia platform in multiple test boxes and test box families. Here are instructions for test box family specific instructions:
 
 - [JOT G5 Final Tester](G5)
-- [JOT M Test Box](M-box)
+- [JOT M Test Box](JOT-M-Test-Box)
 
 ## Controlling options
 
@@ -24,7 +24,7 @@ See further documentation:
 
 ## States
 
-Each machine using Gaia platform has a state machine to ensure that the devices (actuators, robots, etc.) on the machine are in a correct state. This ensures that all initializations are done before testing is started, but also that DUT is locked and released, slide or hatch closed and opened when DUT is replaced, etc.   
+Each machine using Gaia platform has a state machine to ensure that the devices (actuators, robots, etc.) on the machine are in a correct state. This ensures that all initializations are done before testing is started, but also that DUT is locked and released, slide or hatch closed and opened when DUT is replaced, etc.
 
 As a test sequence integrator, you need to follow the state of the tester to know when the testing can be started. For a handler or feeder robot integration, you need to follow the state of the tester to know when it is safe to place DUT in and when the DUT can be picked from the tester.
 
