@@ -20,7 +20,7 @@ A test sequencer follows states on this state diagram:
 ![G5 control sequence with operator](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/jotautomation/G5-Test-Sequencer-Docs/master/pumls/M_box_operator_sequence.puml)
 
 
-### Test Sequence With Handler or Feeder Robot
+### Test Sequence With a Handler or Feeder Robot
 
 ![G5 control sequence with handler](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/jotautomation/G5-Test-Sequencer-Docs/master/pumls/M_box_handler_sequence.puml)
 
