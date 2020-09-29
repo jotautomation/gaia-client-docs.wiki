@@ -13,7 +13,7 @@ We use the Gaia platform in multiple test boxes and test box families. Here are 
 
 ## Controlling options
 
-The Gaia machines are controlled through HTTP API with WebSocket to enable a server to client communication. You can create your own client on top of the API or you can use one of the clients we maintain. Whichever option you choose the same [[key concepts]] apply. I strongly recommend browsing the [HTTP API](HTTP-API#browse-the-api) even, if you use ready-made clients.
+The Gaia machines are controlled through HTTP API with WebSocket to enable a server to client communication. You can create your own client on top of the API or you can use one of the clients we maintain. Whichever option you choose the same [key concepts](Key-Concepts) apply. I strongly recommend browsing the [HTTP API](HTTP-API#browse-the-api) even, if you use ready-made clients.
 
 See further documentation:
 - [HTTP API](HTTP-API)
