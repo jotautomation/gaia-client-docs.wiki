@@ -1,6 +1,6 @@
+# JOT Gaia Platform
 
-
-# What it is?
+## What it is?
 
 Gaia platform is a standardized way to control JOT test machines. You need to learn a couple of [key concepts](Key-Concepts) and you can control any JOT Gaia based machine. The API is based on HTTP and WebSocket but you don't need to go on that level if you don't like to as there are ready-made clients to make your integration work easier.
 
